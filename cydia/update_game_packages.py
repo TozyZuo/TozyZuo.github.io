@@ -123,7 +123,7 @@ def index_package(path: Path) -> tuple[str, str]:
     if not meta.get("Version"):
         raise ValueError(f"Package version missing: {package}")
     if package == "local.sgs.appearance":
-        meta["Description"] += "\n Rootless 0.4.0 has not been verified on 14pm; back up game data before testing."
+        meta["Description"] += f"\n Rootless {meta['Version']} has not been verified on 14pm; back up game data before testing."
     stanza = "\n".join(f"{k}: {meta[k]}" for k in FIELDS if k in meta)
     return package, stanza
 

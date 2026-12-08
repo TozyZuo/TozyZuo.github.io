@@ -204,24 +204,6 @@ Description: Enable webview remote inspect for every app
 Author: TozyZuo
 Name: WebViewInspector
 
-Package: local.sgs.appearance
-Version: 0.4.0
-Architecture: iphoneos-arm64
-Maintainer: Local User
-Depends: firmware (>= 15.0), ellekit
-Filename: debs/SGSLocalAppearance_0.4.0_iphoneos-arm64.deb
-Size: 58208
-MD5sum: d3d69203a90d3ba11acb2f2198f52a54
-SHA1: 8021c48f83f3db2a69bc6c1c0989bdf908e35cf2
-SHA256: 8a024a8b88fa5963012c59d253401ef0aa344ee4439ad5e4a0c836220a7db81e
-Section: Tweaks
-Priority: optional
-Description: Local SGS skin appearance via version-adaptive Lua ZIP.
- Uses the same appearance Lua and data engine as LiveContainer.
- No fixed executable UUID, native RVA or code page hook.
- Rootless 0.4.0 has not been verified on 14pm; back up game data before testing.
-Name: 三国杀本地外观（Rootless 测试版）
-
 Package: local.mjs.appearance
 Version: 0.5.7
 Architecture: iphoneos-arm64
@@ -237,3 +219,21 @@ Priority: optional
 Description: Locally adapts compatible Logic images at load time.
  Close the game before installing. Three-finger hold opens settings.
 Name: 名将杀本地外观（Rootless）
+
+Package: local.sgs.appearance
+Version: 0.4.3
+Architecture: iphoneos-arm64
+Maintainer: Local User
+Depends: firmware (>= 15.0), ellekit
+Filename: debs/SGSLocalAppearance_0.4.3_iphoneos-arm64.deb
+Size: 58228
+MD5sum: fd72e5e447f0f94a34c8b8012fda10d0
+SHA1: a691cf30c743600b110656f03a02374cf9f9f580
+SHA256: b80aa8bcc008152f89bc24827902ce77d9c808bfcf92fa6444924a1bd22cec92
+Section: Tweaks
+Priority: optional
+Description: Local SGS skin appearance via version-adaptive Lua ZIP.
+ Shows in-game skins by grade, highest first.
+ No fixed executable UUID, native RVA or code page hook.
+ Rootless 0.4.3 has not been verified on 14pm; back up game data before testing.
+Name: 三国杀本地外观（Rootless 测试版）
