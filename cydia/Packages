@@ -237,3 +237,20 @@ Description: Local SGS skin appearance via version-adaptive Lua ZIP.
  No fixed executable UUID, native RVA or code page hook.
  Rootless 0.4.3 has not been verified on 14pm; back up game data before testing.
 Name: 三国杀本地外观（Rootless 测试版）
+
+Package: com.tozy.infuseplugin
+Name: Infuse Plugin
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: TozyZuo
+Author: TozyZuo
+Depends: firmware (>= 17.0), mobilesubstrate
+Conflicts: local.tozy.infusetrackdiagnostics
+Replaces: local.tozy.infusetrackdiagnostics
+Section: Tweaks
+Description: Refreshes Infuse Blu-ray audio and subtitle tracks when new streams appear.
+Filename: debs/com.tozy.infuseplugin_1.0_iphoneos-arm64.deb
+Size: 12734
+MD5sum: 5c0a91d6fe9086a30c90cc88fd6b5d4b
+SHA1: 13d9a56d244f7603081683841ebafc8d76a84291
+SHA256: 77913b965e4ab360d6d41fe2390600b6fb4593b5cd8a0ea4454f6c5988c28cf6
