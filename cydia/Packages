@@ -240,15 +240,15 @@ SHA1: 13d9a56d244f7603081683841ebafc8d76a84291
 SHA256: 77913b965e4ab360d6d41fe2390600b6fb4593b5cd8a0ea4454f6c5988c28cf6
 
 Package: local.mjs.appearance
-Version: 0.5.10
+Version: 0.5.11
 Architecture: iphoneos-arm64
 Maintainer: Local User
 Depends: firmware (>= 13.0), ellekit
-Filename: debs/MJSLocalAppearance_0.5.10_iphoneos-arm64.deb
-Size: 134920
-MD5sum: b14612f7af526930e4971bb37fc74847
-SHA1: 2150721d2494b1f8f05bcc838091db48179d2048
-SHA256: 617b53831762f841f6657be95c72a1da6720847f8e66749fcb5c817017e85194
+Filename: debs/MJSLocalAppearance_0.5.11_iphoneos-arm64.deb
+Size: 137272
+MD5sum: 27c52ae17959428ceca784aa4c43c841
+SHA1: ea602a1ec182698895bd3fb40c8f27fb15ec53f9
+SHA256: e4269df82718677d82d1fcad848319302775515ab58f6170e7d61a264cdc6b9e
 Section: Tweaks
 Priority: optional
 Description: Locally adapts compatible Logic images at load time.
