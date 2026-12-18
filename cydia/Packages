@@ -204,24 +204,6 @@ Description: Enable webview remote inspect for every app
 Author: TozyZuo
 Name: WebViewInspector
 
-Package: local.sgs.appearance
-Version: 0.4.3
-Architecture: iphoneos-arm64
-Maintainer: Local User
-Depends: firmware (>= 15.0), ellekit
-Filename: debs/SGSLocalAppearance_0.4.3_iphoneos-arm64.deb
-Size: 58228
-MD5sum: fd72e5e447f0f94a34c8b8012fda10d0
-SHA1: a691cf30c743600b110656f03a02374cf9f9f580
-SHA256: b80aa8bcc008152f89bc24827902ce77d9c808bfcf92fa6444924a1bd22cec92
-Section: Tweaks
-Priority: optional
-Description: Local SGS skin appearance via version-adaptive Lua ZIP.
- Shows in-game skins by grade, highest first.
- No fixed executable UUID, native RVA or code page hook.
- Rootless 0.4.3 has not been verified on 14pm; back up game data before testing.
-Name: 三国杀本地外观（Rootless 测试版）
-
 Package: com.tozy.infuseplugin
 Name: Infuse Plugin
 Version: 1.0
@@ -254,3 +236,21 @@ Priority: optional
 Description: Locally adapts compatible Logic images at load time.
  Close the game before installing. Three-finger hold opens settings.
 Name: 名将杀本地外观（Rootless）
+
+Package: local.sgs.appearance
+Version: 0.4.14
+Architecture: iphoneos-arm64
+Maintainer: Local User
+Depends: firmware (>= 15.0), ellekit
+Filename: debs/SGSLocalAppearance_0.4.14_iphoneos-arm64.deb
+Size: 64848
+MD5sum: 17f1264a4b94d1f943afd1af271fdcff
+SHA1: 0dd36079a896feb777451d768312ed033bda123d
+SHA256: fb1633c55d2e694bd783b4f91d66d36d7e42949e6d50ba97cb8f69127bfd7d85
+Section: Tweaks
+Priority: optional
+Description: Local SGS skin appearance via version-adaptive Lua ZIP.
+ Shows in-game skins by grade, highest first.
+ No fixed executable UUID, native RVA or code page hook.
+ See the repository notes for device test coverage.
+Name: 三国杀本地外观（Rootless 测试版）
