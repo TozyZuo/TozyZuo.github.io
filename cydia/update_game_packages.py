@@ -21,7 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 ALLOWED = {
     "local.mjs.appearance": ("com.ztgame.mjs", "名将杀本地外观（Rootless）"),
-    "local.sgs.appearance": ("com.yoka.newsgs", "三国杀本地外观（Rootless 测试版）"),
+    "local.sgs.appearance": ("com.yoka.newsgs", "三国杀本地外观（Rootless）"),
 }
 FIELDS = (
     "Package", "Version", "Architecture", "Maintainer", "Depends", "Filename",
