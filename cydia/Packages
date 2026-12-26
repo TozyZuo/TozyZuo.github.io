@@ -238,15 +238,15 @@ Description: Locally adapts compatible Logic images at load time.
 Name: 名将杀本地外观（Rootless）
 
 Package: local.sgs.appearance
-Version: 0.4.17
+Version: 0.4.18
 Architecture: iphoneos-arm64
 Maintainer: Local User
 Depends: firmware (>= 15.0), ellekit
-Filename: debs/SGSLocalAppearance_0.4.17_iphoneos-arm64.deb
-Size: 68432
-MD5sum: 61c67db1d738141e2f5b44af9f189b50
-SHA1: 3b1e64d5889e7888981dc327e2830851aa0bde6e
-SHA256: 476f39edb6626d82df331f0cd0964e7362eee69a65d10f51f77616b9ac5095f6
+Filename: debs/SGSLocalAppearance_0.4.18_iphoneos-arm64.deb
+Size: 68772
+MD5sum: 0984b1d3eb832fde9d6cfcd2ba6c889f
+SHA1: bccf1bf57d95ffaf6edca91b78dd8ec15c40011c
+SHA256: 89428b12284b1d5efbe9d78cd34e581852845f3701f7d710068e863389daf57e
 Section: Tweaks
 Priority: optional
 Description: Local SGS skin appearance via version-adaptive Lua ZIP.

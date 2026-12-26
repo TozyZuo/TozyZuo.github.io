@@ -28,14 +28,14 @@
 本源额外提供两款游戏的**越狱版**插件，LC 的 `.dylib` 不属于可直接经 Cydia 安装的包：
 
 - `local.mjs.appearance` 0.5.11：名将杀本地外观，`iphoneos-arm64`，依赖 ElleKit；安装前应完整退出游戏。
-- `local.sgs.appearance` 0.4.17 为 Rootless 版，支持 `iphoneos-arm64`，依赖 ElleKit。皮肤详情页按当前预览保存静态或动态为本地默认，保存后刷新当前武将已打开的列表和详情立绘。即时刷新已通过本地回归，待 14PM 验证。
+- `local.sgs.appearance` 0.4.18 为 Rootless 版，支持 `iphoneos-arm64`，依赖 ElleKit。已拥有静态且尚未解锁动态时，皮肤详情页在升级按钮的位置提供「设为本地动态」。保存后立即刷新，已解锁动态时沿用原生控件。已通过本地回归，待 14PM 验证。
 
 新增或更新这两款游戏 DEB 后，在**本仓库根目录**执行：
 
 ```bash
 python3 cydia/update_game_packages.py \
   cydia/debs/MJSLocalAppearance_0.5.11_iphoneos-arm64.deb \
-  cydia/debs/SGSLocalAppearance_0.4.17_iphoneos-arm64.deb
+  cydia/debs/SGSLocalAppearance_0.4.18_iphoneos-arm64.deb
 ```
 
 该脚本读取 DEB 内的真实 `Package`、`Version`、`Architecture`、`Depends` 和注入过滤配置，检查目标 App，再更新 `Packages` 与 `Packages.bz2`；会逐条核实索引中**所有安装包**的大小和散列值，不会覆盖或删除其他插件。它只更新本地文件，不会自动执行 Git push。`Release` 的仓库身份与架构没有变更时无需重写。
