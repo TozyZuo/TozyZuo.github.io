@@ -240,15 +240,15 @@ Description: Local SGS skin appearance via version-adaptive Lua ZIP.
 Name: 三国杀本地外观（Rootless）
 
 Package: local.mjs.appearance
-Version: 0.5.17
+Version: 0.5.18
 Architecture: iphoneos-arm64
 Maintainer: Local User
 Depends: firmware (>= 13.0), ellekit
-Filename: debs/MJSLocalAppearance_0.5.17_iphoneos-arm64.deb
-Size: 163272
-MD5sum: 92fcfbef9e1044b91f0e7325692ae86b
-SHA1: dab4658516175996b0e8c4fdf6ff0c79d6265259
-SHA256: 3fdd72b40516b7a3771d82d6b4b82c4315e0b8a31ab57d47639fc80dbcd56b9e
+Filename: debs/MJSLocalAppearance_0.5.18_iphoneos-arm64.deb
+Size: 166856
+MD5sum: fdf371c05306d9bde47bb3bf1a4eaa4e
+SHA1: 58a3a685d646efedc134ad7988d7137dcdbb2355
+SHA256: bc905bd7abe0bb977c5dd4d7dff3903f0d059dca7d0dc152e6819d468e2ec359
 Section: Tweaks
 Priority: optional
 Description: Locally adapts compatible Logic images at load time.
