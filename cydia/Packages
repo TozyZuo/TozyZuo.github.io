@@ -221,22 +221,6 @@ MD5sum: 5c0a91d6fe9086a30c90cc88fd6b5d4b
 SHA1: 13d9a56d244f7603081683841ebafc8d76a84291
 SHA256: 77913b965e4ab360d6d41fe2390600b6fb4593b5cd8a0ea4454f6c5988c28cf6
 
-Package: local.mjs.appearance
-Version: 0.5.11
-Architecture: iphoneos-arm64
-Maintainer: Local User
-Depends: firmware (>= 13.0), ellekit
-Filename: debs/MJSLocalAppearance_0.5.11_iphoneos-arm64.deb
-Size: 137272
-MD5sum: 27c52ae17959428ceca784aa4c43c841
-SHA1: ea602a1ec182698895bd3fb40c8f27fb15ec53f9
-SHA256: e4269df82718677d82d1fcad848319302775515ab58f6170e7d61a264cdc6b9e
-Section: Tweaks
-Priority: optional
-Description: Locally adapts compatible Logic images at load time.
- Close the game before installing. Three-finger hold opens settings.
-Name: 名将杀本地外观（Rootless）
-
 Package: local.sgs.appearance
 Version: 0.4.20
 Architecture: iphoneos-arm64
@@ -254,3 +238,19 @@ Description: Local SGS skin appearance via version-adaptive Lua ZIP.
  No fixed executable UUID, native RVA or code page hook.
  See the repository notes for device test coverage.
 Name: 三国杀本地外观（Rootless）
+
+Package: local.mjs.appearance
+Version: 0.5.13
+Architecture: iphoneos-arm64
+Maintainer: Local User
+Depends: firmware (>= 13.0), ellekit
+Filename: debs/MJSLocalAppearance_0.5.13_iphoneos-arm64.deb
+Size: 153696
+MD5sum: b654c1f857e0f3e4e8d55fb5b39225c9
+SHA1: bca794b68f63465aa5925650d5e41699ae87dd02
+SHA256: a2121f96cdb0ae063c55bc02b0ad481bc9db70fbbf814175888a80e119423783
+Section: Tweaks
+Priority: optional
+Description: Locally adapts compatible Logic images at load time.
+ Close the game before installing. Three-finger hold opens settings.
+Name: 名将杀本地外观（Rootless）
