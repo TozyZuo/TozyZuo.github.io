@@ -1,0 +1,72 @@
+{
+  "format": "lc-modules/1",
+  "name": "TozyZuo · LiveContainer",
+  "modules": [
+    {
+      "id": "com.tozy.infuseplugin",
+      "type": "lc-dylib",
+      "name": "Infuse Plugin",
+      "filename": "InfusePlugin.dylib",
+      "author": "TozyZuo",
+      "targetBundleID": "com.firecore.infuse",
+      "minimumOSMajor": 17,
+      "summary": "修复部分蓝光 ISO 在正片播放时缺少音轨或字幕的问题。已验证 Infuse 8.2.4，需 iOS 17 或更高版本。",
+      "versions": [
+        {
+          "version": "1.0",
+          "file": "modules/InfusePlugin/1.0/InfusePlugin.dylib",
+          "sha256": "b5bcc4bf9238c6378172d426f087fd133dce419a98ba91d45db6214236a3bd06",
+          "changes": "进入正片后刷新音轨与字幕列表，可切换国语音轨和 PGS 字幕。"
+        }
+      ]
+    },
+    {
+      "id": "local.sgs.appearance.lc",
+      "type": "lc-dylib",
+      "name": "三国杀本地外观",
+      "filename": "SGSLocalAppearanceLC.dylib",
+      "author": "TozyZuo",
+      "targetBundleID": "com.yoka.newsgs",
+      "minimumOSMajor": 15,
+      "summary": "用于三国杀：一将成名，仅改变本机外观显示。安装前请完全退出游戏。",
+      "versions": [
+        {
+          "version": "0.4.20",
+          "file": "modules/SGSLocalAppearanceLC/0.4.20/SGSLocalAppearanceLC.dylib",
+          "sha256": "e644ceefded466222b90d178939f70a943240dffce7fc2183c252588e8300f7c",
+          "changes": "LC1 · 改进逐鹿天下、身份巅峰等选将界面的皮肤和头像显示。"
+        },
+        {
+          "version": "0.4.19",
+          "file": "modules/SGSLocalAppearanceLC/0.4.19/SGSLocalAppearanceLC.dylib",
+          "sha256": "60ebfae76ee0220675cacf0e48cc0b5b132bb9797a0caf5d0019a78677d81e1b",
+          "changes": "LC1 · 三指长按菜单增加一键选择最高质量皮肤及撤销批量换肤。"
+        }
+      ]
+    },
+    {
+      "id": "local.mjs.appearance.lc",
+      "type": "lc-dylib",
+      "name": "名将杀本地外观",
+      "filename": "MJSLocalAppearanceLC.dylib",
+      "author": "TozyZuo",
+      "targetBundleID": "com.ztgame.mjs",
+      "minimumOSMajor": 15,
+      "summary": "用于名将杀，仅改变本机外观显示。安装或游戏热更新后请完全退出并重新启动游戏。",
+      "versions": [
+        {
+          "version": "0.5.25",
+          "file": "modules/MJSLocalAppearanceLC/0.5.25/MJSLocalAppearanceLC.dylib",
+          "sha256": "0bee3ae2baca4a20cf47c3944ecbc3b499b242c11dc694963dc586fe6471342c",
+          "changes": "修复武将装扮中账号边框与本机边框的切换，并即时刷新武将卡。"
+        },
+        {
+          "version": "0.5.24",
+          "file": "modules/MJSLocalAppearanceLC/0.5.24/MJSLocalAppearanceLC.dylib",
+          "sha256": "e2ef786ab0a04bec3716c1e8915e49f574d1c5662a6444fd440bc54d63e5e0bb",
+          "changes": "修复局外武将卡的本机边框显示。"
+        }
+      ]
+    }
+  ]
+}
